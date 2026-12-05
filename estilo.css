@@ -1,0 +1,159 @@
+/* Reseteo de márgenes y caja estándar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-image: url(imagenes/Fondo\ urbano\ Roott+Co\ en\ negro\ y\ morado.png);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: #334155;
+    max-width: 960px;
+    margin: 20px auto;
+}
+
+/* Encabezado y Navegación */
+header {
+    text-align: center;
+}
+
+nav {
+    background: linear-gradient(to bottom, rgba(137, 43, 226, 0.281), rgba(0, 0, 0, 0.24));
+    padding: 10px 15px;
+    margin-bottom: 15px;
+    border-radius: 15px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+}
+
+nav a {
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+/* Artículos */
+article {
+    background: rgba(0, 0, 0, 0.274);
+    border: 1px solid #8b00ff;
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 15px;
+    box-shadow: 0 0 12px rgba(138, 0, 255, 0.35);
+    color: #eeeeee;
+    transition: 0.3s;
+}
+article:hover {
+    border-color: #b44aff;
+    box-shadow: 0 0 18px rgba(160, 0, 255, 0.6);
+    transform: translateY(-3px);
+}
+article hr {
+    border: none;
+    height: 2px;
+    background: linear-gradient(to right, #7200ff, #d000ff);
+}
+article h2 {
+    color: #a64dff;
+}
+article footer {
+    text-align: right;
+    margin-top: 10px;
+}
+article img{
+        width: 520px;
+    height: auto;
+    display: block;
+    margin: 5px auto;
+}
+
+/* tabla del articulo */
+
+.tabla{
+    width: 800px;
+    height: auto;
+    margin: 1px auto;
+}
+
+
+/* Pie de Página */
+.Enviar{
+    background: blue;
+    width: 180px;
+    height: 25px;
+}
+.Formulario{
+    color: blueviolet;
+}
+
+
+/* elemento header */
+.header1{
+    color: black;
+}
+.logotipo:hover{
+    scale: 1.1;
+}
+
+
+/* botones */
+a:hover{
+    scale: 1.15;
+    background-color: white;
+}
+a {
+    background-color: rgba(137, 43, 226, 0.178);
+    padding: 10px;
+    margin: auto 10px; 
+    border-radius: 10px;
+    color: white
+}
+
+/* tabla */
+  table {
+      width: 100%;
+      border-collapse: collapse;
+      border: 1px solid var(--borde);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    caption {
+      padding: 0.8rem;
+      background-color: var(--morado);
+      color: #ffffff;
+      text-align: left;
+      font-size: 1.05rem;
+      border-radius: 10px 10px 0 0;
+    }
+
+    th,
+    td {
+      padding: 0.8rem 1rem;
+      border: 1px solid var(--borde);
+      text-align: left;
+      vertical-align: top;
+    }
+
+    th {
+      width: 36%;
+      background-color: rgba(126, 34, 206, 0.22);
+      color: var(--lila);
+      font-weight: 700;
+    }
+
+    tbody tr:nth-child(even) td {
+      background-color: rgba(255, 255, 255, 0.04);
+    }
+
+    tbody tr:hover td {
+      background-color: rgba(168, 85, 247, 0.18);
+    }
